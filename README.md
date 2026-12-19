@@ -70,3 +70,7 @@ OPENAI_API_KEY = "your_openai_key"
 ```
 
 Then reboot or redeploy the Streamlit app.
+
+## Licence
+
+Released under the MIT Licence. See [LICENSE](LICENSE).
